@@ -68,10 +68,10 @@
             '</div>' +
             '</div>'
         );
-
-        $('body').append(overlay);
-
+        
         loadPlayerScript();
+        
+        $('body').append(overlay);
 
         Lampa.Controller.add('my_ins_controller', {
             toggle: function () {
