@@ -35,8 +35,6 @@
     }
 
     function startPlugin() {
-        loadPlayerScript();
-
         Lampa.Listener.follow('full', function (e) {
             if (e.type === 'complite') {
                 var render = e.object.activity.render();
@@ -77,12 +75,7 @@
 
         $('body').append(overlay);
 
-        loadPlayerScript(function () {
-            if (window.RendexSDK) {
-                if (typeof window.RendexSDK.process === 'function') window.RendexSDK.process();
-                if (typeof window.RendexSDK.refresh === 'function') window.RendexSDK.refresh();
-            }
-        });
+        loadPlayerScript();
 
         Lampa.Controller.add('my_ins_controller', {
             toggle: function () {
