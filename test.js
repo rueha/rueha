@@ -62,12 +62,8 @@
             '<div class="player" data-player-pane="external" style="width: 100%; height: 100%;">' +
             '<ins ' +
             'data-publisher-id="667641489" ' +
-            'data-type="series" ' +
-            'data-id="10224" ' +
-            'data-design="4" ' +
-            'data-width="100%" ' +
-            'data-height="100%" ' +
-            'style="display: block; width: 100%; height: 100%;">' +
+            'data-type="movie" ' +
+            'data-id="16919"> ' +
             '</ins>' +
             '</div>' +
             '</div>'
